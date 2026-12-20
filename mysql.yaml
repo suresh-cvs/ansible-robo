@@ -1,0 +1,26 @@
+- name: configure mysql server
+  hosts: mysql
+  become: yes
+  tasks:
+  - name: enable MySQL 8.4
+    dnf module enable mysql:8.4 -y
+  
+  - name: Install MySQL 8.4
+    pacakge:
+    name: mysql-server
+    state: present
+
+  - name: enable and start MySql service
+    service:
+      name: mysqld
+      state: restarted
+      enabled: yes
+    
+  - name: setup MySql root passwd
+    command: mysql_secure_installation --set-root-pass "{{ mysql_root_passwd }}"
+
+
+
+
+
+  
