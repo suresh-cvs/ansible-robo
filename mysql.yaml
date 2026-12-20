@@ -7,8 +7,8 @@
   
   - name: Install MySQL 8.4
     package:
-    name: mysql-server
-    state: present
+      name: mysql-server
+      state: present
 
   - name: enable and start MySql service
     service:
