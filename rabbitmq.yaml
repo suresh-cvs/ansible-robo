@@ -10,7 +10,7 @@
   - name: install rabbitmq server
     dnf:
       name:
-      - erland
+      - erlang
       - rabbitmq-server
       state: present
   
