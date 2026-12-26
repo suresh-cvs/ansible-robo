@@ -17,10 +17,4 @@
       enabled: yes
     
   - name: setup MySql root passwd
-    command: mysql_secure_installation --set-root-pass "{{ mysql_root_passwd }}"
-
-
-
-
-
-  
+    command: mysql_secure_installation --set-root-pass "{{ mysql_root_passwd }}"  
