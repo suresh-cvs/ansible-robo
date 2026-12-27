@@ -2,5 +2,21 @@ ansible_user: ec2-user
 ansible_password: DevOps321
 
 mysql_root_passwd: RoboShop@1
+
 mongodb_host: mongodb.devopssuresh.shop
+
 redis_host: redis.devopssuresh.shop
+
+mysql_host: mysql.devopssuresh.shop
+
+rabbitmq_host: rabbitmq.devopssuresh.shop
+
+catalogue_host: catalogue.devopssuresh.shop
+
+user_host: user.devopssuresh.shop
+
+cart_host: cart.devopssuresh.shop
+
+shipping_host: shipping.devopssuresh.shop
+
+payment_host: payment.devopssuresh.shop
