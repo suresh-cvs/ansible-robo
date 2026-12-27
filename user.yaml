@@ -3,11 +3,11 @@
   become: yes
   tasks:
   - name: disable default nodejs
-    command: dnf module enable nodejs -y
+    command: dnf module disable nodejs -y
 
   - name: enable nodejs24
     command: dnf module enable nodejs:24 -y
-    
+
   - name: install nodejs
     dnf:
       name: nodejs
@@ -36,7 +36,7 @@
     file:
       path: /app
       state: directory
-  
+
   - name: download user application
     get_url:
       url: https://raw.githubusercontent.com/daws-92s/roboshop-documentation/refs/heads/main/artifacts/user-v4.zip
@@ -51,20 +51,18 @@
   - name: install dependencies
     community.general.npm:
       path: /app
-
+  
   - name: copy user service
     template:
       src: user.service.j2
       dest: /etc/systemd/system/user.service
- 
+
   - name: daemon reload
     systemd_service:
       daemon_reload: true
-  
+
   - name: start and enable user
     service:
       name: user
       state: restarted
       enabled: yes
-
-
