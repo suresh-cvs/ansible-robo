@@ -44,6 +44,5 @@
 
   - name: unzip catalogue
     unarchive:
-    src: /tmp/catalogue.zip
-    dest: /app
-    
+      src: /tmp/catalogue.zip
+      dest: /app
