@@ -3,3 +3,4 @@ ansible_password: DevOps321
 
 mysql_root_passwd: RoboShop@1
 mongodb_host: mongodb.devopssuresh.shop
+redis_host: redis.devopssuresh.shop
