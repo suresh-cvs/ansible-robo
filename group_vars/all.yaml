@@ -20,3 +20,6 @@ cart_host: cart.devopssuresh.shop
 shipping_host: shipping.devopssuresh.shop
 
 payment_host: payment.devopssuresh.shop
+
+shipping_db_user: shipping
+shipping_db_password: RoboShop@1
